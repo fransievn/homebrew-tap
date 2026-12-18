@@ -6,7 +6,7 @@ cask "skoonmac" do
   # After each new SkoonMac release, bump version and recompute sha256.
   url "https://skoonmac.app/download/SkoonMac.dmg"
   name "SkoonMac"
-  desc "Native, zero-telemetry macOS disk cleaner"
+  desc "Native, zero-telemetry disk cleaner"
   homepage "https://skoonmac.app/"
 
   livecheck do
@@ -14,7 +14,7 @@ cask "skoonmac" do
     strategy :sparkle
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "SkoonMac.app"
 end
